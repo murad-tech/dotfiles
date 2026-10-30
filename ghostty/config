@@ -16,6 +16,7 @@ cursor-text = #000000
 cursor-style-blink = false
 
 # navigation
-keybind = ctrl+k=scroll_page_up
-keybind = ctrl+j=scroll_page_down
+scrollbar = system
+keybind = cmd+k=scroll_page_up
+keybind = cmd+j=scroll_page_down
 keybind = cmd+o=toggle_background_opacity

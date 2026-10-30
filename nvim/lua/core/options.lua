@@ -24,4 +24,4 @@ vim.opt.undofile = true             -- creates undo history
 vim.opt.clipboard = 'unnamedplus'   -- sync OS clipboard with vim
 
 vim.api.nvim_set_hl(0, "Normal",
-    { bg = "NONE" })                -- make neovim transperrent, whatever terminal background opacity settings applies to neovim as well
+    { bg = "none" })                -- make neovim transperrent, whatever terminal background opacity settings applies to neovim as well
